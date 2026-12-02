@@ -1,0 +1,2077 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+			<meta name="viewport" content="width=device-width, initial-scale=1.0">
+				<title>Bezbets Zimbabwe | Sports, Aviator, SkyPilot, Vegas Games &amp; Lucky Numbers</title>
+				<style>
+					/* Scoped Reset & Variables strictly in Bezbets Red (#ED1C24), Black (#060608) & White (#FFFFFF) */
+					#bzb, #bzb * {
+					box-sizing: border-box;
+					margin: 0;
+					padding: 0;
+					}
+
+					#bzb {
+					--bz-red: #ED1C24;
+					--bz-red-hover: #ff2a32;
+					--bz-red-glow: rgba(237, 28, 36, 0.38);
+					--bz-black: #060608;
+					--bz-surface: #100F0F;
+					--bz-surface-2: #19181A;
+					--bz-surface-3: #242225;
+					--bz-border: rgba(255, 255, 255, 0.1);
+					--bz-border-red: rgba(237, 28, 36, 0.55);
+					--bz-white: #FFFFFF;
+					--bz-muted: #A1A1AA;
+					--bz-dim: #71717A;
+					--bz-radius-lg: 20px;
+					--bz-radius-md: 14px;
+					--bz-radius-sm: 10px;
+					font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+					background-color: var(--bz-black);
+					color: var(--bz-white);
+					line-height: 1.45;
+					overflow-x: hidden;
+					padding-bottom: 86px;
+					}
+
+					#bzb a {
+					text-decoration: none;
+					color: inherit;
+					}
+
+					#bzb button {
+					font-family: inherit;
+					cursor: pointer;
+					border: none;
+					background: none;
+					color: inherit;
+					}
+
+					#bzb .bz-container {
+					width: 100%;
+					max-width: 1220px;
+					margin: 0 auto;
+					padding: 0 20px;
+					}
+
+					/* Buttons */
+					#bzb .bz-btn-primary {
+					display: inline-flex;
+					align-items: center;
+					justify-content: center;
+					background: var(--bz-red);
+					color: var(--bz-white);
+					font-weight: 700;
+					font-size: 15px;
+					padding: 13px 26px;
+					border-radius: 10px;
+					box-shadow: 0 6px 22px var(--bz-red-glow);
+					transition: background 0.2s ease, transform 0.15s ease;
+					}
+
+					#bzb .bz-btn-primary:hover {
+					background: var(--bz-red-hover);
+					transform: translateY(-1px);
+					}
+
+					#bzb .bz-btn-secondary {
+					display: inline-flex;
+					align-items: center;
+					justify-content: center;
+					background: rgba(25, 24, 26, 0.85);
+					backdrop-filter: blur(8px);
+					color: var(--bz-white);
+					font-weight: 700;
+					font-size: 15px;
+					padding: 13px 26px;
+					border-radius: 10px;
+					border: 1px solid rgba(255, 255, 255, 0.16);
+					transition: background 0.2s ease, border-color 0.2s ease;
+					}
+
+					#bzb .bz-btn-secondary:hover {
+					background: var(--bz-surface-3);
+					border-color: rgba(255, 255, 255, 0.32);
+					}
+
+					/* ================= TOP QUICK NAV STRIP ================= */
+					#bzb .bz-top-brand {
+					background: var(--bz-red);
+					padding: 12px 0;
+					position: relative;
+					z-index: 20;
+					}
+
+					#bzb .bz-top-brand-inner {
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+					gap: 16px;
+					}
+
+					#bzb .bz-logo img {
+					height: 34px;
+					width: auto;
+					display: block;
+					}
+
+					#bzb .bz-top-actions {
+					display: flex;
+					align-items: center;
+					gap: 10px;
+					}
+
+					#bzb .bz-top-login {
+					font-size: 14px;
+					font-weight: 700;
+					padding: 8px 14px;
+					color: var(--bz-white);
+					}
+
+					#bzb .bz-top-join {
+					background: var(--bz-white);
+					color: var(--bz-black);
+					font-size: 14px;
+					font-weight: 800;
+					padding: 8px 18px;
+					border-radius: 8px;
+					}
+
+					#bzb .bz-cat-strip {
+					background: var(--bz-black);
+					border-bottom: 1px solid var(--bz-border);
+					overflow-x: auto;
+					scrollbar-width: none;
+					position: relative;
+					z-index: 20;
+					}
+					#bzb .bz-cat-strip::-webkit-scrollbar { display: none; }
+
+					#bzb .bz-cat-list {
+					display: flex;
+					align-items: center;
+					gap: 8px;
+					padding: 10px 20px;
+					max-width: 1220px;
+					margin: 0 auto;
+					}
+
+					#bzb .bz-cat-pill {
+					font-size: 13px;
+					font-weight: 700;
+					color: var(--bz-white);
+					padding: 7px 14px;
+					border-radius: 8px;
+					white-space: nowrap;
+					background: var(--bz-surface);
+					border: 1px solid transparent;
+					transition: border-color 0.2s, background 0.2s;
+					}
+
+					#bzb .bz-cat-pill:hover {
+					border-color: var(--bz-red);
+					background: var(--bz-surface-2);
+					}
+
+					/* ================= ALLSTARS-STYLE FULL-BLEED FADING HERO SLIDER ================= */
+					#bzb .bz-hero {
+					position: relative;
+					width: 100%;
+					min-height: 490px;
+					background-color: var(--bz-black);
+					display: flex;
+					flex-direction: column;
+					justify-content: space-between;
+					overflow: hidden;
+					}
+
+					#bzb .bz-slides {
+					position: relative;
+					width: 100%;
+					flex: 1;
+					display: flex;
+					align-items: center;
+					}
+
+					#bzb .bz-slide {
+					position: relative;
+					display: none;
+					width: 100%;
+					min-height: 430px;
+					align-items: center;
+					padding: 46px 0 36px;
+					overflow: hidden;
+					}
+
+					#bzb .bz-slide.active {
+					display: flex;
+					animation: bzSlideReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+					}
+
+					@keyframes bzSlideReveal {
+					from { opacity: 0; }
+					to { opacity: 1; }
+					}
+
+					/* Full-Bleed Animated Background Image Layer */
+					#bzb .bz-hero-bg {
+					position: absolute;
+					inset: -3%;
+					background-size: cover;
+					background-position: 68% center;
+					background-repeat: no-repeat;
+					z-index: 1;
+					opacity: 0.65;
+					will-change: transform;
+					}
+
+					#bzb .bz-slide.active .bz-hero-bg {
+					animation: bzKenBurns 9s ease-out forwards;
+					}
+
+					@keyframes bzKenBurns {
+					0% {
+					transform: scale(1.0) translate3d(0, 0, 0);
+					}
+					100% {
+					transform: scale(1.08) translate3d(-1.5%, -1%, 0);
+					}
+					}
+
+					/* AllStars-Style Seamless Edge & Bottom Fade Vignette into #060608 */
+					#bzb .bz-hero-fade {
+					position: absolute;
+					inset: 0;
+					z-index: 2;
+					pointer-events: none;
+					background:
+					linear-gradient(180deg, rgba(6, 6, 8, 0.55) 0%, rgba(6, 6, 8, 0.08) 38%, rgba(6, 6, 8, 0.72) 78%, #060608 100%),
+					linear-gradient(90deg, #060608 0%, rgba(6, 6, 8, 0.88) 34%, rgba(6, 6, 8, 0.35) 65%, rgba(6, 6, 8, 0.55) 100%),
+					radial-gradient(circle at 72% 45%, rgba(237, 28, 36, 0.24), transparent 60%);
+					}
+
+					#bzb .bz-hero-grid {
+					position: relative;
+					z-index: 3;
+					display: grid;
+					grid-template-columns: 1fr 1.1fr;
+					align-items: center;
+					gap: 32px;
+					}
+
+					#bzb .bz-slide.active .bz-hero-copy {
+					animation: bzCopyLift 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+					}
+
+					@keyframes bzCopyLift {
+					from {
+					opacity: 0;
+					transform: translateY(14px);
+					}
+					to {
+					opacity: 1;
+					transform: translateY(0);
+					}
+					}
+
+					#bzb .bz-hero-copy h1 {
+					font-size: clamp(36px, 4.8vw, 56px);
+					font-weight: 900;
+					line-height: 1.04;
+					letter-spacing: -0.02em;
+					margin-bottom: 12px;
+					text-shadow: 0 4px 24px rgba(0, 0, 0, 0.85);
+					}
+
+					#bzb .bz-hero-eyebrow {
+					font-size: 14px;
+					font-weight: 800;
+					color: var(--bz-red);
+					text-transform: uppercase;
+					letter-spacing: 0.08em;
+					margin-bottom: 6px;
+					}
+
+					#bzb .bz-hero-copy p {
+					font-size: 15px;
+					color: rgba(255, 255, 255, 0.84);
+					max-width: 430px;
+					margin-bottom: 24px;
+					text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
+					}
+
+					#bzb .bz-hero-actions {
+					display: flex;
+					flex-wrap: wrap;
+					gap: 12px;
+					margin-bottom: 14px;
+					}
+
+					#bzb .bz-hero-disclaimer {
+					font-size: 12px;
+					color: var(--bz-muted);
+					}
+
+					/* Borderless Floating Right Promo Callout (Matches AllStars Center/Right Typography) */
+					#bzb .bz-hero-float {
+					display: flex;
+					flex-direction: column;
+					align-items: flex-start;
+					justify-content: center;
+					padding: 16px 0;
+					}
+
+					#bzb .bz-slide.active .bz-hero-float {
+					animation: bzFloatIn 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+					}
+
+					@keyframes bzFloatIn {
+					from {
+					opacity: 0;
+					transform: translateX(18px);
+					}
+					to {
+					opacity: 1;
+					transform: translateX(0);
+					}
+					}
+
+					#bzb .bz-hero-badge {
+					display: inline-block;
+					background: var(--bz-red);
+					color: var(--bz-white);
+					font-size: 11px;
+					font-weight: 800;
+					letter-spacing: 0.08em;
+					text-transform: uppercase;
+					padding: 5px 11px;
+					border-radius: 6px;
+					margin-bottom: 12px;
+					box-shadow: 0 4px 16px rgba(237, 28, 36, 0.45);
+					}
+
+					#bzb .bz-hero-bigtype {
+					font-size: clamp(36px, 4.8vw, 64px);
+					font-weight: 900;
+					line-height: 0.96;
+					text-transform: uppercase;
+					letter-spacing: -0.02em;
+					color: var(--bz-white);
+					text-shadow: 0 6px 28px rgba(0, 0, 0, 0.92);
+					}
+
+					#bzb .bz-hero-bigtype span {
+					color: var(--bz-red);
+					display: block;
+					}
+
+					#bzb .bz-hero-subbanner {
+					margin-top: 10px;
+					font-size: 15px;
+					font-weight: 800;
+					letter-spacing: 0.06em;
+					text-transform: uppercase;
+					color: rgba(255, 255, 255, 0.9);
+					text-shadow: 0 2px 14px rgba(0, 0, 0, 0.95);
+					}
+
+					/* Slider Controls Bar Floating Over Bottom Black Fade */
+					#bzb .bz-slider-controls {
+					position: relative;
+					z-index: 5;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					gap: 12px;
+					padding: 6px 0 22px;
+					margin-top: -12px;
+					}
+
+					#bzb .bz-ctrl-btn {
+					width: 32px;
+					height: 32px;
+					border-radius: 50%;
+					background: rgba(25, 24, 26, 0.85);
+					border: 1px solid var(--bz-border);
+					display: inline-flex;
+					align-items: center;
+					justify-content: center;
+					font-size: 13px;
+					color: var(--bz-white);
+					transition: background 0.2s, border-color 0.2s;
+					}
+
+					#bzb .bz-ctrl-btn:hover {
+					background: var(--bz-surface-3);
+					border-color: var(--bz-red);
+					}
+
+					#bzb .bz-dots {
+					display: inline-flex;
+					align-items: center;
+					gap: 7px;
+					background: rgba(16, 15, 15, 0.85);
+					border: 1px solid var(--bz-border);
+					padding: 8px 14px;
+					border-radius: 999px;
+					}
+
+					#bzb .bz-dot {
+					width: 6px;
+					height: 6px;
+					border-radius: 999px;
+					background: var(--bz-dim);
+					transition: all 0.25s ease;
+					}
+
+					#bzb .bz-dot.active {
+					width: 22px;
+					background: var(--bz-red);
+					}
+
+					/* ================= 3-STEP WELCOME CARD ================= */
+					#bzb .bz-section {
+					padding: 36px 0;
+					}
+
+					#bzb .bz-bonus-box {
+					background: radial-gradient(circle at 50% 0%, rgba(237, 28, 36, 0.16), transparent 65%),
+					var(--bz-surface);
+					border: 1px solid var(--bz-border);
+					border-radius: var(--bz-radius-lg);
+					padding: 34px 32px;
+					}
+
+					#bzb .bz-bonus-box h2 {
+					font-size: clamp(24px, 3vw, 32px);
+					font-weight: 800;
+					margin-bottom: 22px;
+					letter-spacing: -0.015em;
+					}
+
+					#bzb .bz-steps-grid {
+					display: grid;
+					grid-template-columns: repeat(3, 1fr);
+					gap: 16px;
+					margin-bottom: 24px;
+					}
+
+					#bzb .bz-step-card {
+					background: var(--bz-surface-2);
+					border: 1px solid var(--bz-border);
+					border-radius: var(--bz-radius-md);
+					padding: 20px;
+					display: flex;
+					align-items: flex-start;
+					gap: 14px;
+					}
+
+					#bzb .bz-step-card.highlight {
+					border-color: var(--bz-border-red);
+					background: linear-gradient(180deg, rgba(237, 28, 36, 0.16) 0%, var(--bz-surface-2) 100%);
+					}
+
+					#bzb .bz-step-num {
+					flex-shrink: 0;
+					width: 30px;
+					height: 30px;
+					border-radius: 50%;
+					background: var(--bz-red);
+					color: var(--bz-white);
+					font-weight: 800;
+					font-size: 13px;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					margin-top: 2px;
+					}
+
+					#bzb .bz-step-card.highlight .bz-step-num {
+					background: var(--bz-white);
+					color: var(--bz-black);
+					}
+
+					#bzb .bz-step-card h3 {
+					font-size: 15px;
+					font-weight: 700;
+					margin-bottom: 4px;
+					}
+
+					#bzb .bz-step-card p {
+					font-size: 13px;
+					color: var(--bz-muted);
+					line-height: 1.4;
+					}
+
+					#bzb .bz-bonus-footer {
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+					flex-wrap: wrap;
+					gap: 16px;
+					}
+
+					#bzb .bz-bonus-cta-group {
+					display: flex;
+					align-items: center;
+					gap: 16px;
+					flex-wrap: wrap;
+					}
+
+					#bzb .bz-fast-note {
+					display: inline-flex;
+					align-items: center;
+					gap: 7px;
+					font-size: 13px;
+					font-weight: 600;
+					color: var(--bz-white);
+					}
+
+					#bzb .bz-fast-note::before {
+					content: "";
+					width: 8px;
+					height: 8px;
+					border-radius: 50%;
+					background: var(--bz-red);
+					}
+
+					#bzb .bz-terms-note {
+					font-size: 12px;
+					color: var(--bz-dim);
+					}
+
+					/* ================= SECTION HEADERS ================= */
+					#bzb .bz-sec-head {
+					display: flex;
+					align-items: flex-end;
+					justify-content: space-between;
+					gap: 16px;
+					margin-bottom: 20px;
+					}
+
+					#bzb .bz-sec-head h2 {
+					font-size: clamp(26px, 3.2vw, 34px);
+					font-weight: 800;
+					letter-spacing: -0.02em;
+					}
+
+					#bzb .bz-sec-sub {
+					font-size: 14px;
+					color: var(--bz-muted);
+					margin-top: 4px;
+					}
+
+					#bzb .bz-see-all {
+					font-size: 14px;
+					font-weight: 700;
+					color: var(--bz-red);
+					white-space: nowrap;
+					transition: opacity 0.2s;
+					}
+
+					#bzb .bz-see-all:hover {
+					opacity: 0.8;
+					}
+
+					/* ================= GAME CARDS (LOCAL ASSETS + FALLBACK) ================= */
+					#bzb .bz-crash-grid {
+					display: grid;
+					grid-template-columns: repeat(5, 1fr);
+					gap: 16px;
+					}
+
+					#bzb .bz-game-item {
+					display: block;
+					}
+
+					#bzb .bz-game-thumb {
+					position: relative;
+					aspect-ratio: 4 / 4.5;
+					border-radius: var(--bz-radius-md);
+					overflow: hidden;
+					border: 1px solid var(--bz-border);
+					background: linear-gradient(145deg, #241013 0%, #100F0F 100%);
+					display: flex;
+					flex-direction: column;
+					justify-content: flex-end;
+					padding: 14px;
+					transition: transform 0.22s ease, border-color 0.22s ease;
+					}
+
+					#bzb .bz-game-item:hover .bz-game-thumb {
+					transform: translateY(-4px);
+					border-color: var(--bz-red);
+					}
+
+					#bzb .bz-game-thumb img {
+					position: absolute;
+					inset: 0;
+					width: 100%;
+					height: 100%;
+					object-fit: cover;
+					z-index: 1;
+					transition: transform 0.3s ease;
+					}
+
+					#bzb .bz-game-item:hover .bz-game-thumb img {
+					transform: scale(1.04);
+					}
+
+					#bzb .bz-game-thumb::after {
+					content: "";
+					position: absolute;
+					inset: 0;
+					background: linear-gradient(180deg, rgba(0, 0, 0, 0.08) 45%, rgba(6, 6, 8, 0.88) 100%);
+					z-index: 2;
+					pointer-events: none;
+					}
+
+					#bzb .bz-tag {
+					position: absolute;
+					top: 12px;
+					left: 12px;
+					background: var(--bz-red);
+					color: var(--bz-white);
+					font-size: 10px;
+					font-weight: 800;
+					letter-spacing: 0.06em;
+					text-transform: uppercase;
+					padding: 4px 8px;
+					border-radius: 5px;
+					z-index: 3;
+					}
+
+					#bzb .bz-play-circle {
+					position: absolute;
+					right: 12px;
+					bottom: 12px;
+					width: 34px;
+					height: 34px;
+					border-radius: 50%;
+					background: rgba(6, 6, 8, 0.88);
+					border: 1px solid rgba(255, 255, 255, 0.3);
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					font-size: 12px;
+					color: var(--bz-white);
+					z-index: 3;
+					}
+
+					#bzb .bz-game-art-title {
+					position: relative;
+					z-index: 3;
+					font-size: 17px;
+					font-weight: 900;
+					line-height: 1.12;
+					text-transform: uppercase;
+					padding-right: 36px;
+					text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+					}
+
+					#bzb .bz-game-caption {
+					margin-top: 9px;
+					font-size: 13px;
+					font-weight: 600;
+					color: var(--bz-white);
+					}
+
+					/* ================= PICK YOUR GAME (BENTO + TABS) ================= */
+					#bzb .bz-tabs {
+					display: inline-flex;
+					background: var(--bz-surface);
+					border: 1px solid var(--bz-border);
+					padding: 5px;
+					border-radius: 12px;
+					gap: 4px;
+					margin-bottom: 22px;
+					max-width: 100%;
+					overflow-x: auto;
+					}
+
+					#bzb .bz-tab {
+					padding: 9px 18px;
+					border-radius: 9px;
+					font-size: 13px;
+					font-weight: 700;
+					color: var(--bz-muted);
+					white-space: nowrap;
+					transition: all 0.2s ease;
+					}
+
+					#bzb .bz-tab.active {
+					background: var(--bz-white);
+					color: var(--bz-black);
+					}
+
+					#bzb .bz-bento-panel {
+					display: none;
+					}
+
+					#bzb .bz-bento-panel.active {
+					display: grid;
+					grid-template-columns: 1.55fr 1fr 1fr 1fr;
+					grid-template-rows: repeat(2, 1fr);
+					gap: 16px;
+					}
+
+					#bzb .bz-bento-featured {
+					grid-row: 1 / 3;
+					display: flex;
+					flex-direction: column;
+					}
+
+					#bzb .bz-bento-featured .bz-game-thumb {
+					flex: 1;
+					aspect-ratio: auto;
+					min-height: 360px;
+					}
+
+					#bzb .bz-bento-featured .bz-game-art-title {
+					font-size: 26px;
+					}
+
+					/* ================= PROVIDERS GRID ================= */
+					#bzb .bz-providers-grid {
+					display: grid;
+					grid-template-columns: repeat(7, 1fr);
+					gap: 12px;
+					}
+
+					#bzb .bz-provider-pill {
+					background: var(--bz-surface);
+					border: 1px solid var(--bz-border);
+					border-radius: var(--bz-radius-sm);
+					height: 62px;
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					padding: 0 12px;
+					font-size: 13px;
+					font-weight: 800;
+					letter-spacing: 0.04em;
+					color: var(--bz-muted);
+					text-transform: uppercase;
+					transition: border-color 0.2s, color 0.2s, background 0.2s;
+					}
+
+					#bzb .bz-provider-pill:hover {
+					border-color: var(--bz-red);
+					color: var(--bz-white);
+					background: var(--bz-surface-2);
+					}
+
+					/* ================= ALWAYS SOMETHING ON (PROMOS) ================= */
+					#bzb .bz-promos-grid {
+					display: grid;
+					grid-template-columns: repeat(4, 1fr);
+					gap: 16px;
+					}
+
+					#bzb .bz-promo-card {
+					background: var(--bz-surface);
+					border: 1px solid var(--bz-border);
+					border-radius: var(--bz-radius-md);
+					overflow: hidden;
+					display: flex;
+					flex-direction: column;
+					transition: transform 0.2s ease, border-color 0.2s ease;
+					}
+
+					#bzb .bz-promo-card:hover {
+					transform: translateY(-3px);
+					border-color: var(--bz-red);
+					}
+
+					#bzb .bz-promo-banner {
+					position: relative;
+					height: 175px;
+					padding: 18px;
+					display: flex;
+					flex-direction: column;
+					justify-content: flex-end;
+					background: linear-gradient(135deg, #b91c1c 0%, #18181b 70%, #09090b 100%);
+					border-bottom: 1px solid var(--bz-border);
+					overflow: hidden;
+					}
+
+					#bzb .bz-promo-banner img {
+					position: absolute;
+					inset: 0;
+					width: 100%;
+					height: 100%;
+					object-fit: cover;
+					opacity: 0.55;
+					z-index: 1;
+					}
+
+					#bzb .bz-promo-banner strong {
+					position: relative;
+					z-index: 2;
+					font-size: 22px;
+					font-weight: 900;
+					line-height: 1.1;
+					text-transform: uppercase;
+					text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
+					}
+
+					#bzb .bz-promo-body {
+					padding: 16px;
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+					gap: 12px;
+					flex: 1;
+					}
+
+					#bzb .bz-promo-body h3 {
+					font-size: 15px;
+					font-weight: 700;
+					margin-bottom: 4px;
+					}
+
+					#bzb .bz-promo-body p {
+					font-size: 12px;
+					color: var(--bz-muted);
+					}
+
+					#bzb .bz-arrow-box {
+					flex-shrink: 0;
+					width: 34px;
+					height: 34px;
+					border-radius: 8px;
+					background: var(--bz-surface-2);
+					border: 1px solid var(--bz-border);
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					font-size: 14px;
+					color: var(--bz-white);
+					}
+
+					/* ================= ONLINE OR IN STORE (PAYMENTS) ================= */
+					#bzb .bz-pay-wrap {
+					position: relative;
+					background: radial-gradient(circle at 20% 20%, rgba(237, 28, 36, 0.14), transparent 50%);
+					padding: 20px 0;
+					}
+
+					#bzb .bz-pay-intro {
+					max-width: 480px;
+					margin-bottom: 24px;
+					}
+
+					#bzb .bz-pay-intro h2 {
+					font-size: clamp(28px, 3.5vw, 38px);
+					font-weight: 800;
+					margin-bottom: 10px;
+					}
+
+					#bzb .bz-pay-intro p {
+					font-size: 14px;
+					color: var(--bz-muted);
+					}
+
+					#bzb .bz-pay-grid {
+					display: grid;
+					grid-template-columns: repeat(5, 1fr);
+					gap: 12px;
+					}
+
+					#bzb .bz-pay-tile {
+					background: var(--bz-white);
+					color: var(--bz-black);
+					height: 68px;
+					border-radius: var(--bz-radius-sm);
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					font-weight: 900;
+					font-size: 15px;
+					letter-spacing: -0.01em;
+					padding: 0 12px;
+					text-align: center;
+					}
+
+					#bzb .bz-pay-tile.dark-tile {
+					background: var(--bz-surface-2);
+					color: var(--bz-white);
+					border: 1px solid var(--bz-border);
+					}
+
+					#bzb .bz-pay-tile.hidden-pay {
+					display: none;
+					}
+
+					#bzb .bz-pay-grid.expanded .bz-pay-tile.hidden-pay {
+					display: flex;
+					}
+
+					#bzb .bz-show-more-wrap {
+					display: flex;
+					justify-content: center;
+					margin-top: 18px;
+					}
+
+					#bzb .bz-show-more-btn {
+					background: var(--bz-surface-2);
+					border: 1px solid var(--bz-border);
+					color: var(--bz-white);
+					font-size: 13px;
+					font-weight: 700;
+					padding: 10px 20px;
+					border-radius: 10px;
+					display: inline-flex;
+					align-items: center;
+					gap: 8px;
+					}
+
+					/* ================= FAQ SECTION ================= */
+					#bzb .bz-faq-grid {
+					display: grid;
+					grid-template-columns: 0.75fr 1.25fr;
+					gap: 36px;
+					align-items: start;
+					}
+
+					#bzb .bz-faq-left h2 {
+					font-size: clamp(30px, 3.8vw, 42px);
+					font-weight: 800;
+					line-height: 1.08;
+					margin-bottom: 12px;
+					}
+
+					#bzb .bz-faq-left p {
+					font-size: 14px;
+					color: var(--bz-muted);
+					}
+
+					#bzb .bz-faq-list {
+					display: flex;
+					flex-direction: column;
+					gap: 10px;
+					}
+
+					#bzb .bz-faq-item {
+					background: var(--bz-surface);
+					border: 1px solid var(--bz-border);
+					border-radius: var(--bz-radius-sm);
+					overflow: hidden;
+					}
+
+					#bzb .bz-faq-q {
+					width: 100%;
+					padding: 18px 20px;
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+					gap: 14px;
+					text-align: left;
+					font-size: 15px;
+					font-weight: 700;
+					color: var(--bz-white);
+					}
+
+					#bzb .bz-faq-chevron {
+					color: var(--bz-red);
+					font-size: 13px;
+					transition: transform 0.25s ease;
+					}
+
+					#bzb .bz-faq-item.open .bz-faq-chevron {
+					transform: rotate(180deg);
+					}
+
+					#bzb .bz-faq-a {
+					display: none;
+					padding: 12px 20px 18px;
+					font-size: 14px;
+					color: var(--bz-muted);
+					line-height: 1.55;
+					border-top: 1px solid rgba(255, 255, 255, 0.05);
+					}
+
+					#bzb .bz-faq-item.open .bz-faq-a {
+					display: block;
+					}
+
+					/* ================= CLOSING CTA & APP DOWNLOAD ================= */
+					#bzb .bz-closing-card {
+					background: radial-gradient(circle at 50% 85%, rgba(237, 28, 36, 0.24), transparent 60%),
+					var(--bz-surface);
+					border: 1px solid var(--bz-border);
+					border-radius: var(--bz-radius-lg);
+					padding: 48px 24px;
+					text-align: center;
+					}
+
+					#bzb .bz-closing-card h2 {
+					font-size: clamp(28px, 3.8vw, 40px);
+					font-weight: 800;
+					line-height: 1.12;
+					margin-bottom: 22px;
+					}
+
+					#bzb .bz-closing-btns {
+					display: flex;
+					justify-content: center;
+					gap: 12px;
+					flex-wrap: wrap;
+					margin-bottom: 18px;
+					}
+
+					#bzb .bz-app-download {
+					margin-top: 22px;
+					padding-top: 22px;
+					border-top: 1px solid var(--bz-border);
+					display: flex;
+					flex-direction: column;
+					align-items: center;
+					gap: 10px;
+					}
+
+					#bzb .bz-app-download img {
+					max-width: 220px;
+					height: auto;
+					}
+
+					/* ================= STICKY BOTTOM PROMO BAR ================= */
+					#bzb .bz-sticky-bar {
+					position: fixed;
+					left: 0;
+					right: 0;
+					bottom: 0;
+					z-index: 999;
+					background: rgba(10, 10, 13, 0.95);
+					backdrop-filter: blur(12px);
+					border-top: 1px solid var(--bz-border);
+					padding: 11px 0;
+					}
+
+					#bzb .bz-sticky-inner {
+					display: flex;
+					align-items: center;
+					justify-content: space-between;
+					gap: 12px;
+					}
+
+					#bzb .bz-sticky-info {
+					display: flex;
+					align-items: center;
+					gap: 12px;
+					}
+
+					#bzb .bz-gift-icon {
+					width: 36px;
+					height: 36px;
+					border-radius: 9px;
+					background: rgba(237, 28, 36, 0.16);
+					border: 1px solid var(--bz-border-red);
+					color: var(--bz-red);
+					display: flex;
+					align-items: center;
+					justify-content: center;
+					font-weight: 900;
+					font-size: 16px;
+					flex-shrink: 0;
+					}
+
+					#bzb .bz-sticky-title {
+					font-size: 14px;
+					font-weight: 700;
+					}
+
+					#bzb .bz-sticky-title span {
+					color: var(--bz-red);
+					}
+
+					#bzb .bz-sticky-sub {
+					font-size: 11px;
+					color: var(--bz-muted);
+					}
+
+					#bzb .bz-sticky-actions {
+					display: flex;
+					align-items: center;
+					gap: 10px;
+					flex-shrink: 0;
+					}
+
+					#bzb .bz-sticky-actions .bz-btn-secondary,
+					#bzb .bz-sticky-actions .bz-btn-primary {
+					padding: 10px 18px;
+					font-size: 13px;
+					}
+
+					/* ================= MOBILE RESPONSIVE ================= */
+					@media (max-width: 900px) {
+					#bzb .bz-hero {
+					min-height: 430px;
+					}
+
+					#bzb .bz-slide {
+					min-height: 380px;
+					padding: 36px 0 28px;
+					}
+
+					#bzb .bz-hero-bg {
+					background-position: center 20%;
+					opacity: 0.52;
+					}
+
+					#bzb .bz-hero-fade {
+					background:
+					linear-gradient(180deg, rgba(6, 6, 8, 0.35) 0%, rgba(6, 6, 8, 0.72) 55%, #060608 100%),
+					radial-gradient(circle at 50% 25%, rgba(237, 28, 36, 0.25), transparent 65%);
+					}
+
+					#bzb .bz-hero-grid {
+					grid-template-columns: 1fr;
+					gap: 18px;
+					}
+
+					#bzb .bz-hero-float {
+					order: -1;
+					padding: 0;
+					}
+
+					#bzb .bz-hero-bigtype {
+					font-size: 32px;
+					}
+
+					#bzb .bz-hero-actions .bz-btn-primary,
+					#bzb .bz-hero-actions .bz-btn-secondary {
+					flex: 1;
+					}
+
+					#bzb .bz-bonus-box {
+					padding: 24px 18px;
+					}
+
+					#bzb .bz-steps-grid {
+					grid-template-columns: 1fr;
+					}
+
+					/* Horizontal Swipe Carousels on Mobile */
+					#bzb .bz-crash-grid {
+					display: flex;
+					overflow-x: auto;
+					scroll-snap-type: x mandatory;
+					gap: 12px;
+					padding-bottom: 6px;
+					scrollbar-width: none;
+					}
+					#bzb .bz-crash-grid::-webkit-scrollbar { display: none; }
+
+					#bzb .bz-crash-grid .bz-game-item {
+					flex: 0 0 44%;
+					scroll-snap-align: start;
+					}
+
+					#bzb .bz-bento-panel.active {
+					display: flex;
+					overflow-x: auto;
+					scroll-snap-type: x mandatory;
+					gap: 12px;
+					padding-bottom: 6px;
+					scrollbar-width: none;
+					}
+					#bzb .bz-bento-panel.active::-webkit-scrollbar { display: none; }
+
+					#bzb .bz-bento-panel.active .bz-game-item,
+					#bzb .bz-bento-panel.active .bz-bento-featured {
+					flex: 0 0 44%;
+					scroll-snap-align: start;
+					}
+
+					#bzb .bz-bento-featured .bz-game-thumb {
+					min-height: unset;
+					aspect-ratio: 4 / 4.5;
+					}
+
+					#bzb .bz-bento-featured .bz-game-art-title {
+					font-size: 17px;
+					}
+
+					#bzb .bz-providers-grid {
+					display: flex;
+					overflow-x: auto;
+					gap: 10px;
+					scrollbar-width: none;
+					}
+					#bzb .bz-providers-grid::-webkit-scrollbar { display: none; }
+
+					#bzb .bz-provider-pill {
+					flex: 0 0 34%;
+					}
+
+					#bzb .bz-promos-grid {
+					display: flex;
+					overflow-x: auto;
+					scroll-snap-type: x mandatory;
+					gap: 12px;
+					scrollbar-width: none;
+					}
+					#bzb .bz-promos-grid::-webkit-scrollbar { display: none; }
+
+					#bzb .bz-promo-card {
+					flex: 0 0 82%;
+					scroll-snap-align: start;
+					}
+
+					#bzb .bz-pay-grid {
+					grid-template-columns: repeat(3, 1fr);
+					}
+
+					#bzb .bz-faq-grid {
+					grid-template-columns: 1fr;
+					gap: 20px;
+					}
+
+					#bzb .bz-sticky-actions .bz-btn-secondary {
+					display: none;
+					}
+					}
+				</style>
+			</head>
+	<body>
+
+		<div id="bzb">
+
+			<!-- TOP BRAND BAR & CATEGORY STRIP -->
+			<header class="bz-top-brand">
+				<div class="bz-container bz-top-brand-inner">
+					<a href="https://bezbets.co.zw/sports" class="bz-logo">
+						<img src="https://s3.eu-central-1.wasabisys.com/online-eu1-5b2e35d888/public/17b36fdb-2dae-5549-6372-89bcd54d6f4e" alt="Bezbets">
+      </a>
+					<div class="bz-top-actions">
+						<a href="https://bezbets.co.zw/sports" class="bz-top-login">Login</a>
+						<a href="https://bezbets.co.zw/sign-up" class="bz-top-join">Join</a>
+					</div>
+				</div>
+			</header>
+
+			<nav class="bz-cat-strip" aria-label="Quick Categories">
+				<div class="bz-cat-list">
+					<a href="https://bezbets.co.zw/sports" class="bz-cat-pill">Sports</a>
+					<a href="https://bezbets.co.zw/skypilot" class="bz-cat-pill">SkyPilot</a>
+					<a href="https://bezbets.co.zw/spribe/8200" class="bz-cat-pill">Aviator</a>
+					<a href="https://bezbets.co.zw/casino/slots" class="bz-cat-pill">Vegas Games</a>
+					<a href="https://bezbets.co.zw/casino/vegas-tables" class="bz-cat-pill">Vegas Tables</a>
+					<a href="https://bezbets.co.zw/betgames-external/4001" class="bz-cat-pill">Betgames</a>
+					<a href="https://bezbets.co.zw/lotto" class="bz-cat-pill">Lucky Numbers</a>
+					<a href="https://bezbets.co.zw/dogs/50" class="bz-cat-pill">Dogs</a>
+				</div>
+			</nav>
+
+			<!-- 1. ALLSTARS-STYLE FULL-BLEED FADING HERO CAROUSEL -->
+			<section class="bz-hero" aria-label="Featured Bezbets Promotions">
+				<div class="bz-slides">
+					<!-- Slide 1: Aviator -->
+					<div class="bz-slide active">
+						<div class="bz-hero-bg" style="background-image: url('file:///C:/Users/loshy/Documents/Bezbets_files/aviator_vertical_L.webp');"></div>
+						<div class="bz-hero-fade"></div>
+						<div class="bz-container bz-hero-grid">
+							<div class="bz-hero-copy">
+								<div class="bz-hero-eyebrow">Spribe Hit Game</div>
+								<h1>Aviator</h1>
+								<p>Fly, climb the leaderboard, and catch the multiplier before takeoff.</p>
+								<div class="bz-hero-actions">
+									<a href="https://bezbets.co.zw/sign-up" class="bz-btn-primary">Join Bezbets</a>
+									<a href="https://bezbets.co.zw/spribe/8200" class="bz-btn-secondary">Launch Aviator</a>
+								</div>
+								<div class="bz-hero-disclaimer">18+ | Gamble Responsibly · T&amp;Cs apply.</div>
+							</div>
+							<div class="bz-hero-float">
+								<span class="bz-hero-badge">Top Played</span>
+								<div class="bz-hero-bigtype">
+									CATCH THE
+									<span>MULTIPLIER.</span>
+								</div>
+								<div class="bz-hero-subbanner">Instant rounds · Rapid payouts</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- Slide 2: Aviatrix -->
+					<div class="bz-slide">
+						<div class="bz-hero-bg" style="background-image: url('file:///C:/Users/loshy/Documents/Bezbets_files/nft-aviatrix_vertical_L.webp');"></div>
+						<div class="bz-hero-fade"></div>
+						<div class="bz-container bz-hero-grid">
+							<div class="bz-hero-copy">
+								<div class="bz-hero-eyebrow">Crash Games</div>
+								<h1>Aviatrix</h1>
+								<p>Fly high for a share of the prizes. Place your bet, watch the multiplier climb, and cash out in time.</p>
+								<div class="bz-hero-actions">
+									<a href="https://bezbets.co.zw/sign-up" class="bz-btn-primary">Join Bezbets</a>
+									<a href="https://bezbets.co.zw/casino/slots" class="bz-btn-secondary">Play Now</a>
+								</div>
+								<div class="bz-hero-disclaimer">18+ | Gamble Responsibly · T&amp;Cs apply.</div>
+							</div>
+							<div class="bz-hero-float">
+								<span class="bz-hero-badge">Featured Crash Game</span>
+								<div class="bz-hero-bigtype">
+									FLY HIGH.
+									<span>CONQUER THE SKY.</span>
+								</div>
+								<div class="bz-hero-subbanner">Daily crash tournaments</div>
+							</div>
+						</div>
+					</div>
+
+					<!-- Slide 3: SkyPilot -->
+					<div class="bz-slide">
+						<div class="bz-hero-bg" style="background-image: url('file:///C:/Users/loshy/Documents/Bezbets_files/skypilot-4Wz8XyHR.webp');"></div>
+						<div class="bz-hero-fade"></div>
+						<div class="bz-container bz-hero-grid">
+							<div class="bz-hero-copy">
+								<div class="bz-hero-eyebrow">Network Promotion</div>
+								<h1>SkyPilot</h1>
+								<p>Take off with SkyPilot on Bezbets and climb the daily and weekly leaderboards.</p>
+								<div class="bz-hero-actions">
+									<a href="https://bezbets.co.zw/skypilot" class="bz-btn-primary">Play SkyPilot</a>
+									<a href="https://bezbets.co.zw/sign-up" class="bz-btn-secondary">Register</a>
+								</div>
+								<div class="bz-hero-disclaimer">18+ | Gamble Responsibly · T&amp;Cs apply.</div>
+							</div>
+							<div class="bz-hero-float">
+								<span class="bz-hero-badge">Instant Cashout</span>
+								<div class="bz-hero-bigtype">
+									SOAR HIGHER.
+									<span>WIN FASTER.</span>
+								</div>
+								<div class="bz-hero-subbanner">Leaderboard prizes every week</div>
+							</div>
+						</div>
+					</div>
+				</div>
+
+				<div class="bz-slider-controls">
+					<button type="button" class="bz-ctrl-btn" id="bzPrev" aria-label="Previous slide">&#10094;</button>
+					<div class="bz-dots" id="bzDots">
+						<button type="button" class="bz-dot active" data-slide="0" aria-label="Slide 1"></button>
+						<button type="button" class="bz-dot" data-slide="1" aria-label="Slide 2"></button>
+						<button type="button" class="bz-dot" data-slide="2" aria-label="Slide 3"></button>
+					</div>
+					<button type="button" class="bz-ctrl-btn" id="bzNext" aria-label="Next slide">&#10095;</button>
+					<button type="button" class="bz-ctrl-btn" id="bzPause" aria-label="Pause autoplay">&#10074;&#10074;</button>
+				</div>
+			</section>
+
+			<!-- 2. 3-STEP ONBOARDING BONUS CARD -->
+			<section class="bz-section">
+				<div class="bz-container">
+					<div class="bz-bonus-box">
+						<h2>Get started on Bezbets today.</h2>
+						<div class="bz-steps-grid">
+							<div class="bz-step-card">
+								<div class="bz-step-num">1</div>
+								<div>
+									<h3>Register</h3>
+									<p>Open your Bezbets account online in under a minute.</p>
+								</div>
+							</div>
+							<div class="bz-step-card">
+								<div class="bz-step-num">2</div>
+								<div>
+									<h3>Deposit</h3>
+									<p>EcoCash, InnBucks, Omari, Paynow, card, or cash in branch.</p>
+								</div>
+							</div>
+							<div class="bz-step-card highlight">
+								<div class="bz-step-num">3</div>
+								<div>
+									<h3>Claim Welcome Bonus</h3>
+									<p>Unlock your new player bonus and play Sports, Aviator &amp; Vegas Games.</p>
+								</div>
+							</div>
+						</div>
+						<div class="bz-bonus-footer">
+							<div class="bz-bonus-cta-group">
+								<a href="https://bezbets.co.zw/sign-up" class="bz-btn-primary">Join Bezbets Now</a>
+								<span class="bz-fast-note">Takes under a minute.</span>
+							</div>
+							<span class="bz-terms-note">New players · 18+ | Gamble Responsibly · T&amp;Cs apply.</span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 3. CRASH GAMES ROW -->
+			<section class="bz-section">
+				<div class="bz-container">
+					<div class="bz-sec-head">
+						<div>
+							<h2>Crash Games</h2>
+						</div>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-see-all">See all &rarr;</a>
+					</div>
+
+					<div class="bz-crash-grid">
+						<a href="https://bezbets.co.zw/spribe/8200" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/aviator_vertical_L.webp" alt="Aviator" onerror="this.style.display='none'">
+									<span class="bz-tag">Crash</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Aviator</div>
+								</div>
+							<div class="bz-game-caption">Aviator</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/nft-aviatrix_vertical_L.webp" alt="Aviatrix" onerror="this.style.display='none'">
+									<span class="bz-tag">Crash</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Aviatrix</div>
+								</div>
+							<div class="bz-game-caption">Aviatrix</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/Spaceman-Bnpgeuaw.webp" alt="Spaceman" onerror="this.style.display='none'">
+									<span class="bz-tag">Crash</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Spaceman</div>
+								</div>
+							<div class="bz-game-caption">Spaceman</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/vs10bbcbls1000_horizontal_L.webp" alt="Big Bass Crash" onerror="this.style.display='none'">
+									<span class="bz-tag">Crash</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Big Bass Crash</div>
+								</div>
+							<div class="bz-game-caption">Big Bass Crash</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/skypilot" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/skypilot_vertical_L.webp" alt="SkyPilot" onerror="this.style.display='none'">
+									<span class="bz-tag">Crash</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">SkyPilot</div>
+								</div>
+							<div class="bz-game-caption">SkyPilot</div>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- 4. PICK YOUR GAME (TABS + BENTO GRID) -->
+			<section class="bz-section">
+				<div class="bz-container">
+					<div class="bz-sec-head">
+						<div>
+							<h2>Pick your game.</h2>
+							<p class="bz-sec-sub">Tap any game to join and play.</p>
+						</div>
+					</div>
+
+					<div class="bz-tabs" role="tablist">
+						<button type="button" class="bz-tab active" data-tab="slots">Hot Slots</button>
+						<button type="button" class="bz-tab" data-tab="live">Vegas Tables</button>
+						<button type="button" class="bz-tab" data-tab="numbers">Lucky Numbers</button>
+						<button type="button" class="bz-tab" data-tab="sports">Sports</button>
+					</div>
+
+					<!-- Tab 1: Hot Slots -->
+					<div class="bz-bento-panel active" id="panel-slots">
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item bz-bento-featured">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/Gates_of_Olympus-CJJKPsiE.webp" alt="Gates of Olympus" onerror="this.style.display='none'">
+									<span class="bz-tag">Hot</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Gates of Olympus</div>
+								</div>
+							<div class="bz-game-caption">Gates of Olympus</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/Sweet_Bonanza-CRVla8Rx.webp" alt="Sweet Bonanza" onerror="this.style.display='none'">
+									<span class="bz-tag">Hot</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Sweet Bonanza</div>
+								</div>
+							<div class="bz-game-caption">Sweet Bonanza</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/Buffalo_King_Megaways-BX132qtw.webp" alt="Buffalo King Megaways" onerror="this.style.display='none'">
+									<span class="bz-tag">Hot</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Buffalo King</div>
+								</div>
+							<div class="bz-game-caption">Buffalo King Megaways</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/Great_Rhino_Megaways-DWX6MZG7.webp" alt="Great Rhino Megaways" onerror="this.style.display='none'">
+									<span class="bz-tag">Hot</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Great Rhino</div>
+								</div>
+							<div class="bz-game-caption">Great Rhino Megaways</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/Wolf_Gold-D7lWpz1g.webp" alt="Wolf Gold" onerror="this.style.display='none'">
+									<span class="bz-tag">Hot</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Wolf Gold</div>
+								</div>
+							<div class="bz-game-caption">Wolf Gold</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/seven_hot-D2ZD5r58.webp" alt="Seven Hot" onerror="this.style.display='none'">
+									<span class="bz-tag">Hot</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Seven Hot</div>
+								</div>
+							<div class="bz-game-caption">Seven Hot</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/100_dreamcatcher-pMZ5IwOF.webp" alt="100 Dream Catcher" onerror="this.style.display='none'">
+									<span class="bz-tag">Hot</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">100 Dream Catcher</div>
+								</div>
+							<div class="bz-game-caption">100 Dream Catcher</div>
+						</a>
+					</div>
+
+					<!-- Tab 2: Vegas Tables & Live -->
+					<div class="bz-bento-panel" id="panel-live">
+						<a href="https://bezbets.co.zw/roulettes/first-person-roulette/17" class="bz-game-item bz-bento-featured">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/originals_plinko_vertical_L.webp" alt="First Person Roulette" onerror="this.style.display='none'">
+									<span class="bz-tag">Live</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">First Person Roulette</div>
+								</div>
+							<div class="bz-game-caption">First Person Roulette</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/roulettes/roulette/4" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Table</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Roulette</div>
+							</div>
+							<div class="bz-game-caption">Roulette</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/roulettes/roulette/5" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Live</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Spin &amp; Win</div>
+							</div>
+							<div class="bz-game-caption">Spin &amp; Win</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/betgames-external/4001" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Betgames</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Betgames TV</div>
+							</div>
+							<div class="bz-game-caption">Betgames Live</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/vegas-tables" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/originals_dice_vertical_L.webp" alt="Dice" onerror="this.style.display='none'">
+									<span class="bz-tag">Originals</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Dice</div>
+								</div>
+							<div class="bz-game-caption">Dice</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/vegas-tables" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/originals_mines_wide_L.webp" alt="Mines" onerror="this.style.display='none'">
+									<span class="bz-tag">Originals</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Mines</div>
+								</div>
+							<div class="bz-game-caption">Mines</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/casino/vegas-tables" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/originals_limbo_vertical_L.webp" alt="Limbo" onerror="this.style.display='none'">
+									<span class="bz-tag">Originals</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">Limbo</div>
+								</div>
+							<div class="bz-game-caption">Limbo</div>
+						</a>
+					</div>
+
+					<!-- Tab 3: Lucky Numbers -->
+					<div class="bz-bento-panel" id="panel-numbers">
+						<a href="https://bezbets.co.zw/lotto" class="bz-game-item bz-bento-featured">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Daily Draw</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">UK 49's Lunch &amp; Tea</div>
+							</div>
+							<div class="bz-game-caption">UK 49's Lunchtime &amp; Teatime</div>
+						</a>
+						<a href="https://bezbets.co.zw/lotto" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Numbers</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Gosloto 5/36</div>
+							</div>
+							<div class="bz-game-caption">Russia Gosloto 5/36</div>
+						</a>
+						<a href="https://bezbets.co.zw/lotto" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Numbers</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Gosloto 6/45</div>
+							</div>
+							<div class="bz-game-caption">Russia Gosloto 6/45</div>
+						</a>
+						<a href="https://bezbets.co.zw/lotto" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Numbers</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">SA Daily Lotto</div>
+							</div>
+							<div class="bz-game-caption">SA Daily Lotto</div>
+						</a>
+						<a href="https://bezbets.co.zw/lotto" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Numbers</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Greece Powerball</div>
+							</div>
+							<div class="bz-game-caption">Greece Powerball</div>
+						</a>
+						<a href="https://bezbets.co.zw/lotto" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Numbers</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">SA PowerBall</div>
+							</div>
+							<div class="bz-game-caption">SA PowerBall</div>
+						</a>
+						<a href="https://bezbets.co.zw/lotto" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Numbers</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Rapid Keno</div>
+							</div>
+							<div class="bz-game-caption">Rapid Keno</div>
+						</a>
+					</div>
+
+					<!-- Tab 4: Sports & Virtuals -->
+					<div class="bz-bento-panel" id="panel-sports">
+						<a href="https://bezbets.co.zw/sports" class="bz-game-item bz-bento-featured">
+							<div class="bz-game-thumb">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/sg_swipefootball_97_horizontal_L.webp" alt="Premier League" onerror="this.style.display='none'">
+									<span class="bz-tag">Sportsbook</span>
+									<span class="bz-play-circle">&#9654;</span>
+									<div class="bz-game-art-title">English Premier League</div>
+								</div>
+							<div class="bz-game-caption">English Premier League</div>
+						</a>
+						<a href="https://bezbets.co.zw/sports" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Football</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">UEFA Champions League</div>
+							</div>
+							<div class="bz-game-caption">UEFA Champions League</div>
+						</a>
+						<a href="https://bezbets.co.zw/sports" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Football</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">La Liga</div>
+							</div>
+							<div class="bz-game-caption">Spanish La Liga</div>
+						</a>
+						<a href="https://bezbets.co.zw/sports" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Football</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Serie A</div>
+							</div>
+							<div class="bz-game-caption">Italian Serie A</div>
+						</a>
+						<a href="https://bezbets.co.zw/dogs/50" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Racing</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Virtual Dogs</div>
+							</div>
+							<div class="bz-game-caption">Virtual Greyhounds</div>
+						</a>
+						<a href="https://bezbets.co.zw/sports" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Basketball</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">NBA</div>
+							</div>
+							<div class="bz-game-caption">NBA Basketball</div>
+						</a>
+						<a href="https://bezbets.co.zw/sports" class="bz-game-item">
+							<div class="bz-game-thumb">
+								<span class="bz-tag">Virtuals</span>
+								<span class="bz-play-circle">&#9654;</span>
+								<div class="bz-game-art-title">Zoom Virtual Soccer</div>
+							</div>
+							<div class="bz-game-caption">Zoom Virtual Soccer</div>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- 5. GAME PROVIDERS GRID -->
+			<section class="bz-section">
+				<div class="bz-container">
+					<div class="bz-providers-grid">
+						<a href="https://bezbets.co.zw/spribe/8200" class="bz-provider-pill">Spribe</a>
+						<a href="https://bezbets.co.zw/skypilot" class="bz-provider-pill">Aardvark</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Pragmatic Play</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Aviatrix</a>
+						<a href="https://bezbets.co.zw/betgames-external/4001" class="bz-provider-pill">Betgames</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Evolution</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Amatic</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">NetEnt</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Red Tiger</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Spinomenal</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">AGT</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Booming Games</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Synot</a>
+						<a href="https://bezbets.co.zw/casino/slots" class="bz-provider-pill">Yggdrasil</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- 6. ALWAYS SOMETHING ON (PROMOS) -->
+			<section class="bz-section">
+				<div class="bz-container">
+					<div class="bz-sec-head">
+						<div>
+							<h2>Always something on.</h2>
+						</div>
+					</div>
+
+					<div class="bz-promos-grid">
+						<a href="https://bezbets.co.zw/sign-up" class="bz-promo-card">
+							<div class="bz-promo-banner">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/Gates_of_Olympus-CJJKPsiE.webp" alt="" onerror="this.style.display='none'">
+									<strong>
+										Welcome<br>Bonus</strong>
+								</div>
+							<div class="bz-promo-body">
+								<div>
+									<h3>New Player Welcome</h3>
+									<p>Register and unlock your starter bonus today.</p>
+								</div>
+								<span class="bz-arrow-box">&rarr;</span>
+							</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/skypilot" class="bz-promo-card">
+							<div class="bz-promo-banner">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/skypilot-4Wz8XyHR.webp" alt="" onerror="this.style.display='none'">
+									<strong>
+										SkyPilot<br>Leaderboard</strong>
+								</div>
+							<div class="bz-promo-body">
+								<div>
+									<h3>Daily &amp; Weekly Prizes</h3>
+									<p>Fly SkyPilot and compete for daily cash and prizes.</p>
+								</div>
+								<span class="bz-arrow-box">&rarr;</span>
+							</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/spribe/8200" class="bz-promo-card">
+							<div class="bz-promo-banner">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/aviator_vertical_L.webp" alt="" onerror="this.style.display='none'">
+									<strong>
+										Aviator<br>Rain</strong>
+								</div>
+							<div class="bz-promo-body">
+								<div>
+									<h3>Aviator Free Bets</h3>
+									<p>Claim live chat rain drops during peak hours.</p>
+								</div>
+								<span class="bz-arrow-box">&rarr;</span>
+							</div>
+						</a>
+
+						<a href="https://bezbets.co.zw/sports" class="bz-promo-card">
+							<div class="bz-promo-banner">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/sg_swipefootball_97_horizontal_L.webp" alt="" onerror="this.style.display='none'">
+									<strong>
+										Multi-Bet<br>Boost</strong>
+								</div>
+							<div class="bz-promo-body">
+								<div>
+									<h3>Accumulator Boost</h3>
+									<p>Stack your football picks for boosted payouts.</p>
+								</div>
+								<span class="bz-arrow-box">&rarr;</span>
+							</div>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- 7. ONLINE OR IN STORE (PAYMENT METHODS & BRANCHES) -->
+			<section class="bz-section bz-pay-wrap">
+				<div class="bz-container">
+					<div class="bz-pay-intro">
+						<h2>Online or in store.</h2>
+						<p>Instant mobile wallets and cards online, or deposit and collect payouts in cash at any Bezbets retail branch.</p>
+					</div>
+
+					<div class="bz-pay-grid" id="bzPayGrid">
+						<div class="bz-pay-tile">EcoCash</div>
+						<div class="bz-pay-tile">InnBucks</div>
+						<div class="bz-pay-tile">Omari</div>
+						<div class="bz-pay-tile">VISA / Mastercard</div>
+						<div class="bz-pay-tile">ZIMSWITCH</div>
+						<div class="bz-pay-tile dark-tile hidden-pay">OneMoney</div>
+						<div class="bz-pay-tile dark-tile hidden-pay">Paynow</div>
+						<div class="bz-pay-tile dark-tile hidden-pay">Bezbets Cash Voucher</div>
+						<a href="https://bezbets.co.zw/page/branches" class="bz-pay-tile dark-tile hidden-pay">Bulawayo Branches</a>
+						<a href="https://bezbets.co.zw/page/branches" class="bz-pay-tile dark-tile hidden-pay">Harare Branches</a>
+					</div>
+
+					<div class="bz-show-more-wrap">
+						<button type="button" class="bz-show-more-btn" id="bzPayToggle">
+							<span>Show more</span> &#9662;
+						</button>
+					</div>
+				</div>
+			</section>
+
+			<!-- 8. QUESTIONS, ANSWERED (FAQ ACCORDION) -->
+			<section class="bz-section">
+				<div class="bz-container bz-faq-grid">
+					<div class="bz-faq-left">
+						<h2>
+							Questions,<br>answered.</h2>
+						<p>Licensing, sign-up, deposits and retail branches.</p>
+					</div>
+
+					<div class="bz-faq-list">
+						<div class="bz-faq-item">
+							<button type="button" class="bz-faq-q">
+								<span>What is Bezbets?</span>
+								<span class="bz-faq-chevron">&#9662;</span>
+							</button>
+							<div class="bz-faq-a">
+								Bezbets is a Zimbabwean sports betting, crash games (Aviator, SkyPilot, Aviatrix), Vegas slots, and lucky numbers platform operating online at bezbets.co.zw and across retail betting branches.
+							</div>
+						</div>
+
+						<div class="bz-faq-item">
+							<button type="button" class="bz-faq-q">
+								<span>Is Bezbets licensed in Zimbabwe?</span>
+								<span class="bz-faq-chevron">&#9662;</span>
+							</button>
+							<div class="bz-faq-a">
+								Yes. Bezbets operates under regulatory oversight by the Lotteries and Gaming Board of Zimbabwe and enforces strict 18+ responsible gambling policies.
+							</div>
+						</div>
+
+						<div class="bz-faq-item">
+							<button type="button" class="bz-faq-q">
+								<span>How do I open a Bezbets account?</span>
+								<span class="bz-faq-chevron">&#9662;</span>
+							</button>
+							<div class="bz-faq-a">
+								Tap any "Join Bezbets" button on this page to open the registration form at bezbets.co.zw/sign-up, enter your mobile number and details, and verify your account in under a minute.
+							</div>
+						</div>
+
+						<div class="bz-faq-item">
+							<button type="button" class="bz-faq-q">
+								<span>How can I deposit and withdraw at Bezbets?</span>
+								<span class="bz-faq-chevron">&#9662;</span>
+							</button>
+							<div class="bz-faq-a">
+								Fund your wallet or withdraw winnings via EcoCash, InnBucks, Omari, Paynow, Visa/Mastercard, or in cash over the counter at any Bezbets retail branch.
+							</div>
+						</div>
+
+						<div class="bz-faq-item">
+							<button type="button" class="bz-faq-q">
+								<span>Where are Bezbets betting branches located?</span>
+								<span class="bz-faq-chevron">&#9662;</span>
+							</button>
+							<div class="bz-faq-a">
+								Visit <a href="https://bezbets.co.zw/page/branches" style="color:#ED1C24;text-decoration:underline;">bezbets.co.zw/page/branches</a> for our full list of retail branches in Bulawayo, Harare, and across Zimbabwe.
+							</div>
+						</div>
+
+						<div class="bz-faq-item">
+							<button type="button" class="bz-faq-q">
+								<span>Where can I get help with responsible gambling?</span>
+								<span class="bz-faq-chevron">&#9662;</span>
+							</button>
+							<div class="bz-faq-a">
+								Betting is strictly for persons aged 18 and older. Warning: Gambling can be addictive, winners know when to stop. Visit our <a href="https://bezbets.co.zw/page/responsible-gaming" style="color:#ED1C24;text-decoration:underline;">Responsible Gaming</a> page for support tools.
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 9. CLOSING CTA & ANDROID APK DOWNLOAD -->
+			<section class="bz-section">
+				<div class="bz-container">
+					<div class="bz-closing-card">
+						<h2>
+							Your Bezbets<br>welcome bonus is waiting.</h2>
+						<div class="bz-closing-btns">
+							<a href="https://bezbets.co.zw/sign-up" class="bz-btn-primary">Join Bezbets</a>
+							<a href="https://bezbets.co.zw/sports" class="bz-btn-secondary">Login</a>
+						</div>
+						<div class="bz-terms-note">18+ | Gamble Responsibly · T&amp;Cs apply.</div>
+
+						<div class="bz-app-download">
+							<a href="https://update.adv.bet/app-online/bezbets.co.zw_arm64-v8a_8373e86.apk" target="_blank" rel="noopener">
+								<img src="file:///C:/Users/loshy/Documents/Bezbets_files/DOWNLOAD_APP_button_asdzux.svg" alt="Download Bezbets Android App">
+          </a>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- 10. STICKY BOTTOM PROMO BAR -->
+			<div class="bz-sticky-bar">
+				<div class="bz-container bz-sticky-inner">
+					<div class="bz-sticky-info">
+						<div class="bz-gift-icon">&#9733;</div>
+						<div>
+							<div class="bz-sticky-title">
+								Bezbets <span>Welcome Offer</span>
+							</div>
+							<div class="bz-sticky-sub">Sports, Aviator &amp; Vegas Games · 18+ | Gamble Responsibly</div>
+						</div>
+					</div>
+					<div class="bz-sticky-actions">
+						<a href="https://bezbets.co.zw/sports" class="bz-btn-secondary">Login</a>
+						<a href="https://bezbets.co.zw/sign-up" class="bz-btn-primary">Join now</a>
+					</div>
+				</div>
+			</div>
+
+		</div>
+
+		<script>
+			(function() {
+			const root = document.getElementById('bzb');
+			if (!root) return;
+
+			// 1. Hero Carousel Logic
+			const slides = root.querySelectorAll('.bz-slide');
+			const dots = root.querySelectorAll('.bz-dot');
+			const prevBtn = root.querySelector('#bzPrev');
+			const nextBtn = root.querySelector('#bzNext');
+			const pauseBtn = root.querySelector('#bzPause');
+			let current = 0;
+			let playing = true;
+			let timer = null;
+
+			function showSlide(index) {
+			current = (index + slides.length) % slides.length;
+			slides.forEach((s, i) => {
+			s.classList.remove('active');
+			if (i === current) {
+			void s.offsetWidth; // Restart background motion animation cleanly
+			s.classList.add('active');
+			}
+			});
+			dots.forEach((d, i) => d.classList.toggle('active', i === current));
+			}
+
+			function startAuto() {
+			stopAuto();
+			if (playing) {
+			timer = setInterval(() => showSlide(current + 1), 5500);
+			}
+			}
+
+			function stopAuto() {
+			if (timer) clearInterval(timer);
+			}
+
+			prevBtn.addEventListener('click', () => { showSlide(current - 1); startAuto(); });
+			nextBtn.addEventListener('click', () => { showSlide(current + 1); startAuto(); });
+			dots.forEach(dot => {
+			dot.addEventListener('click', () => {
+			showSlide(Number(dot.dataset.slide));
+			startAuto();
+			});
+			});
+
+			pauseBtn.addEventListener('click', () => {
+			playing = !playing;
+			pauseBtn.innerHTML = playing ? '&#10074;&#10074;' : '&#9654;';
+			if (playing) startAuto(); else stopAuto();
+			});
+
+			startAuto();
+
+			// 2. Category Tabs ("Pick your game.")
+			const tabs = root.querySelectorAll('.bz-tab');
+			const panels = root.querySelectorAll('.bz-bento-panel');
+
+			tabs.forEach(tab => {
+			tab.addEventListener('click', () => {
+			const target = tab.dataset.tab;
+			tabs.forEach(t => t.classList.toggle('active', t === tab));
+			panels.forEach(p => p.classList.toggle('active', p.id === 'panel-' + target));
+			});
+			});
+
+			// 3. Payment Grid Show More Toggle
+			const payGrid = root.querySelector('#bzPayGrid');
+			const payToggle = root.querySelector('#bzPayToggle');
+			payToggle.addEventListener('click', () => {
+			const isExpanded = payGrid.classList.toggle('expanded');
+			payToggle.innerHTML = isExpanded ? '<span>Show less</span> &#9652;' : '<span>Show more</span> &#9662;';
+			});
+
+			// 4. FAQ Accordion
+			const faqItems = root.querySelectorAll('.bz-faq-item');
+			faqItems.forEach(item => {
+			const btn = item.querySelector('.bz-faq-q');
+			btn.addEventListener('click', () => {
+			const wasOpen = item.classList.contains('open');
+			faqItems.forEach(i => i.classList.remove('open'));
+			if (!wasOpen) item.classList.add('open');
+			});
+			});
+			})();
+		</script>
+
+	</body>
+</html>
